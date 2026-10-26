@@ -62,3 +62,12 @@
 47. [Glossario](Parte-V-Riferimento#cap-47)
 48. [Stato, limiti noti e fix storici](Parte-V-Riferimento#cap-48)
 49. [FAQ](Parte-V-Riferimento#cap-49)
+
+**Pagine di approfondimento**
+- [Riferimento builtin Core](Riferimento-builtin-Core)
+- [Catalogo conformance Core](Catalogo-conformance-Core)
+- [Catalogo conformance Full](Catalogo-conformance-Full)
+- [Sorgenti degli esempi](Sorgenti-esempi)
+- [Sorgenti self-hosted](Sorgenti-self-hosted)
+- [Documenti di riferimento](Documenti)
+- [Indice analitico](Indice-analitico)

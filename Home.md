@@ -117,6 +117,19 @@ Convenzioni:
 48. [Stato, limiti noti e fix storici](Parte-V-Riferimento#cap-48)
 49. [FAQ](Parte-V-Riferimento#cap-49)
 
+
+## Pagine di approfondimento
+
+| pagina | contenuto |
+|---|---|
+| [Riferimento builtin Core](Riferimento-builtin-Core) | ogni primitiva Core: firma, comportamento, errori |
+| [Catalogo conformance Core](Catalogo-conformance-Core) | tutti i 37 casi Core con codice, output atteso e stato (interprete JS, seed) |
+| [Catalogo conformance Full](Catalogo-conformance-Full) | tutti i 12 casi Full con codice e output golden |
+| [Sorgenti degli esempi](Sorgenti-esempi) | `examples/*.td` completi e task del benchmark AI con soluzioni |
+| [Sorgenti self-hosted](Sorgenti-self-hosted) | tutti i file di `selfhost/` (S1) |
+| [Documenti di riferimento](Documenti) | SPEC, SPEC-CORE, BOOTSTRAP, STATUS, CHANGELOG e i README del progetto |
+| [Indice analitico](Indice-analitico) | voci A–Z con rimando alla sezione |
+
 ---
 
 Sorgente di questa wiki: [`TUTORIAL.md`](https://github.com/GPuntobit/triad2.0/blob/main/TUTORIAL.md) nel repository (stesso contenuto, in un unico file).
