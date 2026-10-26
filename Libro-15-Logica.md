@@ -153,3 +153,8 @@ Il sorgente completo è nell'appendice [Sorgenti degli esempi](Sorgenti-esempi).
 1. Aggiungi alla famiglia la regola `fratello(?a, ?b)` (stesso genitore, persone diverse).
 2. Scrivi la regola `lunghezza(?lista, ?n)` con `is`.
 3. Spiega perché `solve ?x = f(?x)` non ha soluzioni.
+<!-- nav -->
+
+---
+
+← [Capitolo 14 — Tipi, struct e multiple dispatch](Libro-14-Tipi-e-dispatch) · [Sommario](Home) · [Capitolo 16 — Codice come dato e macro](Libro-16-Codice-come-dato) →

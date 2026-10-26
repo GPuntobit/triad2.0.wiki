@@ -185,3 +185,8 @@ una questione più sottile, che il capitolo 9 affronta in dettaglio.
 2. Scrivi un'espressione che sia vera se `anno` è bisestile: divisibile per 4 e non per 100,
    oppure divisibile per 400.
 3. Spiega perché `-2 ^ 2` vale `4` in Core e come scriveresti "meno (due al quadrato)".
+<!-- nav -->
+
+---
+
+← [Capitolo 5 — Valori e tipi](Libro-05-Valori-e-tipi) · [Sommario](Home) · [Capitolo 7 — Decidere e ripetere](Libro-07-Controllo-del-flusso) →

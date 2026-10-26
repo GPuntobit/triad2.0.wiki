@@ -124,3 +124,8 @@ riferimento accanto è un ottimo esercizio di comprensione.
 2. Scrivi tre metodi di `descrivi` per `Int`, `String` e `Any` e prevedi quale viene scelto per
    `descrivi(:a)`.
 3. Riscrivi in Core (liste etichettate e `typeof`) l'esempio `area` del paragrafo 14.4.
+<!-- nav -->
+
+---
+
+← [Capitolo 13 — Progetto: un piccolo interprete](Libro-13-Progetto-interprete) · [Sommario](Home) · [Capitolo 15 — Programmazione logica](Libro-15-Logica) →

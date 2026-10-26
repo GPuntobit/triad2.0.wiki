@@ -189,3 +189,8 @@ ciao, mondo
 2. Scrivi `cifre(n)` che conti le cifre decimali di un intero positivo (usa `%` e un ciclo per
    dividere per 10).
 3. Scrivi `hanoi(n, da, a, via)` che stampi le mosse della torre di Hanoi con `n` dischi.
+<!-- nav -->
+
+---
+
+← [Capitolo 7 — Decidere e ripetere](Libro-07-Controllo-del-flusso) · [Sommario](Home) · [Capitolo 9 — Lambda, chiusure e visibilità dei nomi](Libro-09-Chiusure-e-scope) →

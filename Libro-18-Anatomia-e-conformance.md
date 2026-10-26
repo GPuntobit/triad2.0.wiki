@@ -83,3 +83,8 @@ sono il modello migliore da imitare.
 - Un caso di conformità fissa stdout e codice di uscita di un programma, byte per byte.
 - `run.mjs` esegue la suite; `--update` va usato con prudenza.
 - I nuovi casi si scrivono a mano, a partire dalla specifica.
+<!-- nav -->
+
+---
+
+← [Capitolo 17 — Garanzie, costrutti Full e interfaccia](Libro-17-Garanzie-e-interfaccia) · [Sommario](Home) · [Capitolo 19 — L'interprete di riferimento](Libro-19-Interprete-di-riferimento) →

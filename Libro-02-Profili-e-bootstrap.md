@@ -110,3 +110,8 @@ terza descrive Full come specifica.
 - La catena S0→S4 parte dal seed in codice macchina e arriva a un compilatore che compila se
   stesso.
 - Gli strumenti in Node.js servono allo sviluppo e restano fuori dalla catena.
+<!-- nav -->
+
+---
+
+← [Capitolo 1 — Perché Triad](Libro-01-Perche-Triad) · [Sommario](Home) · [Capitolo 3 — L'ambiente e il primo programma](Libro-03-Primo-programma) →

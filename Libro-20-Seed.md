@@ -35,8 +35,9 @@ stringhe) con tag 3. Il layout completo della memoria e la mappa delle etichette
 Scrivere migliaia di byte a mano non è praticabile: `seed/dev/gen_seed.js` è un piccolo
 assembler scritto in JavaScript. Funzioni come `B(...)` emettono byte, `L(nome)` definisce
 un'etichetta, `je`, `jne`, `jmp`, `callL` emettono salti con indirizzi risolti alla fine,
-`callIat(i)` chiama l'i-esima funzione importata; aiutanti con il nome dell'istruzione
-(`incRsi`, `cmpByteRsiImm('(')`, …) emettono le istruzioni x86-64 corrispondenti. In fondo, il
+`callIat(i)` chiama l'i-esima funzione importata; altri aiutanti con il nome dell'istruzione
+(`leaRip`, `movRaxMemRip`, `movMemRipRax`, `xorR`, …) emettono le istruzioni x86-64
+corrispondenti, e `reloc` registra gli indirizzi da correggere. In fondo, il
 "PE builder" scrive intestazioni, sezione di codice e tabelle di importazione, e salva il dump.
 
 ## 20.4 Come si modifica
@@ -62,3 +63,8 @@ stadi successivi porteranno su Linux la logica dell'interprete.
 - Il seed è codice macchina generato da un dump verificato; usa solo `KERNEL32`.
 - Registri a ruolo fisso e valori taggati a 2 bit.
 - `gen_seed.js` è l'assembler di sviluppo; ogni modifica aggiorna dump, impronta e documenti.
+<!-- nav -->
+
+---
+
+← [Capitolo 19 — L'interprete di riferimento](Libro-19-Interprete-di-riferimento) · [Sommario](Home) · [Capitolo 21 — Verso il self-hosting](Libro-21-Self-hosting) →

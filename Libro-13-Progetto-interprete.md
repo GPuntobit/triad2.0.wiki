@@ -196,3 +196,8 @@ per contribuirvi.
 2. Aggiungi le parentesi, come descritto al punto 1 del paragrafo 13.4.
 3. Fai in modo che una variabile sconosciuta produca un errore `[:Err, :undef, nome]` invece di
    valere 0, e propagalo fino a `valuta`.
+<!-- nav -->
+
+---
+
+← [Capitolo 12 — Quando le cose vanno storte](Libro-12-Errori-e-runtime) · [Sommario](Home) · [Capitolo 14 — Tipi, struct e multiple dispatch](Libro-14-Tipi-e-dispatch) →

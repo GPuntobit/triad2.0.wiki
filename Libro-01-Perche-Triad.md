@@ -138,3 +138,8 @@ println(nipoti[1].chi)        # :dave
 - Il linguaggio è definito da uno standard scritto e da una suite di conformità eseguibile.
 - Il progetto vuole fare a meno di qualunque linguaggio ospite, partendo da un seed in codice
   macchina.
+<!-- nav -->
+
+---
+
+← [Prefazione](Libro-00-Prefazione) · [Sommario](Home) · [Capitolo 2 — Due profili e una catena](Libro-02-Profili-e-bootstrap) →

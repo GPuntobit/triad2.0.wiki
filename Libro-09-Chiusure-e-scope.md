@@ -177,3 +177,8 @@ il terreno agli effetti dichiarati di Full).
    interna e restituisce la lista.
 3. Spiega, con le regole del paragrafo 9.5, che cosa stampa un programma in cui una funzione
    nominata assegna una variabile globale e poi la stampa.
+<!-- nav -->
+
+---
+
+← [Capitolo 8 — Funzioni e ricorsione](Libro-08-Funzioni) · [Sommario](Home) · [Capitolo 10 — Liste e dati strutturati](Libro-10-Liste) →

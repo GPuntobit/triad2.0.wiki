@@ -134,3 +134,8 @@ il suo sorgente completo e l'output di riferimento sono nelle appendici
 1. Scrivi `radice_intera(n)` con un `requires n >= 0` e un `ensures` che verifichi il risultato.
 2. Usa `with budget` per proteggere una ricerca `solve` su regole ricorsive.
 3. Traduci in Core l'esempio di destrutturazione `for (k, v) in …` del paragrafo 17.6.
+<!-- nav -->
+
+---
+
+← [Capitolo 16 — Codice come dato e macro](Libro-16-Codice-come-dato) · [Sommario](Home) · [Capitolo 18 — Anatomia del progetto e contratto di conformità](Libro-18-Anatomia-e-conformance) →

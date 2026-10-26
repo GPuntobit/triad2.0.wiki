@@ -81,3 +81,8 @@ percorrere. Dove il libro descrive qualcosa che non gira ancora, lo dichiara; do
 qualcosa che gira, lo dimostra.
 
 Buona lettura.
+<!-- nav -->
+
+---
+
+[Sommario](Home) · [Capitolo 1 — Perché Triad](Libro-01-Perche-Triad) →

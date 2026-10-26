@@ -139,3 +139,8 @@ colonna di destra e provalo su Windows.
 2. Scrivi `somma_sicura(xs)` che restituisca un errore `:type` se un elemento non è un intero.
 3. Prendi un programma che usa una lambda a due parametri e riscrivilo perché giri anche sul
    seed.
+<!-- nav -->
+
+---
+
+← [Capitolo 11 — Stringhe, simboli e byte](Libro-11-Stringhe-e-byte) · [Sommario](Home) · [Capitolo 13 — Progetto: un piccolo interprete](Libro-13-Progetto-interprete) →

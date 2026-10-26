@@ -159,3 +159,8 @@ l'argomento del capitolo 6.
 2. Scrivi un programma che stampi, su tre righe, un testo che contenga una tabulazione, delle
    virgolette e un backslash.
 3. Prova a scrivere `println(1.5)` e osserva il messaggio d'errore dell'interprete.
+<!-- nav -->
+
+---
+
+← [Capitolo 3 — L'ambiente e il primo programma](Libro-03-Primo-programma) · [Sommario](Home) · [Capitolo 5 — Valori e tipi](Libro-05-Valori-e-tipi) →

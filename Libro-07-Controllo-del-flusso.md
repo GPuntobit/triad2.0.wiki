@@ -182,3 +182,8 @@ sola categoria sintattica, l'espressione, e quindi meno regole da ricordare.
    di 5 con `Buzz` e di entrambi con `FizzBuzz`.
 2. Con `while` e `break`, trova il più piccolo `n` tale che `n * n > 1000`.
 3. Che cosa vale `if false 1 end`? Verifica stampandolo.
+<!-- nav -->
+
+---
+
+← [Capitolo 6 — Espressioni, operatori e variabili](Libro-06-Espressioni) · [Sommario](Home) · [Capitolo 8 — Funzioni e ricorsione](Libro-08-Funzioni) →

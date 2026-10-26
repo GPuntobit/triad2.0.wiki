@@ -73,3 +73,8 @@ caso di conformità.
 - Valori `{t, v}`; interi `BigInt` con wrap a 64 bit.
 - `writeVar` realizza le regole di scope; i segnali JS realizzano `return`/`break`/`continue`.
 - Le estensioni seguono lo standard, non lo precedono.
+<!-- nav -->
+
+---
+
+← [Capitolo 18 — Anatomia del progetto e contratto di conformità](Libro-18-Anatomia-e-conformance) · [Sommario](Home) · [Capitolo 20 — Il seed in codice macchina](Libro-20-Seed) →

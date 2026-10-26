@@ -157,3 +157,8 @@ impossibile da risolvere, e il linguaggio non ci prova.
 2. Scrivi `descrivi(v)` che restituisca `"numero"`, `"testo"` o `"altro"` a seconda del tipo di
    `v`, usando `typeof`.
 3. Perché `[1, 2] == [2, 1]` è `false` mentre `"ab" == "a" * "b"` è `true`?
+<!-- nav -->
+
+---
+
+← [Capitolo 4 — Le parole del linguaggio](Libro-04-Lessico) · [Sommario](Home) · [Capitolo 6 — Espressioni, operatori e variabili](Libro-06-Espressioni) →

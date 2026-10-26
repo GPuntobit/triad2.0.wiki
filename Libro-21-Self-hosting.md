@@ -31,3 +31,8 @@ stessi passi.
 - S1 è in `selfhost/`, a prototipi; la CI esegue `main.td` sul seed.
 - Il codice S1 rispetta i limiti del seed (`get` da 0, liste di interi).
 - Il percorso è descritto in `TASK.md`.
+<!-- nav -->
+
+---
+
+← [Capitolo 20 — Il seed in codice macchina](Libro-20-Seed) · [Sommario](Home) · [Capitolo 22 — Gli strumenti di sviluppo](Libro-22-Strumenti) →

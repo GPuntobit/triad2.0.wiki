@@ -171,3 +171,8 @@ node seed/dev/triad_core.cjs conformance/core/cases/ricorsione/program.td
    messaggio e il codice di uscita (`echo $?` su Linux, `echo %ERRORLEVEL%` su Windows).
 3. Apri tre casi a caso nel catalogo della conformità Core e prova a prevederne l'output prima di
    leggerlo.
+<!-- nav -->
+
+---
+
+← [Capitolo 2 — Due profili e una catena](Libro-02-Profili-e-bootstrap) · [Sommario](Home) · [Capitolo 4 — Le parole del linguaggio](Libro-04-Lessico) →

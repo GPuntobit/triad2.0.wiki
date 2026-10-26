@@ -42,3 +42,8 @@ implementazioni. E una dichiarazione vale quanto la verifica che la sostiene.
 - `triad-cli` raccoglie test, verifica AI e generazione del seed.
 - `ai/`, `editors/` e `docs/` completano l'ecosistema.
 - La CI verifica Core, il seed Windows e il seed Linux.
+<!-- nav -->
+
+---
+
+← [Capitolo 21 — Verso il self-hosting](Libro-21-Self-hosting) · [Sommario](Home) · [Appendici](Home#appendici) →

@@ -185,3 +185,8 @@ simboli è immediato; confrontare due stringhe richiede di esaminarne i byte.
 2. Scrivi `dividi(s)` che restituisca la lista delle parole separate da spazi.
 3. Scrivi un programma che legga un file passato in `ARGS[1]` e stampi quante volte vi compare la
    parola `end`.
+<!-- nav -->
+
+---
+
+← [Capitolo 10 — Liste e dati strutturati](Libro-10-Liste) · [Sommario](Home) · [Capitolo 12 — Quando le cose vanno storte](Libro-12-Errori-e-runtime) →

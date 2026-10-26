@@ -124,3 +124,8 @@ p(2) = 17
 1. Scrivi una macro `@twice(e)` che esegua `e` due volte.
 2. Costruisci con `Expr` l'albero di `f(1, 2)` e confrontalo con `:(f(1, 2))`.
 3. Perché `@swap` senza `gensym` fallirebbe se una delle variabili si chiamasse `tmp`?
+<!-- nav -->
+
+---
+
+← [Capitolo 15 — Programmazione logica](Libro-15-Logica) · [Sommario](Home) · [Capitolo 17 — Garanzie, costrutti Full e interfaccia](Libro-17-Garanzie-e-interfaccia) →

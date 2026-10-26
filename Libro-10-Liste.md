@@ -243,3 +243,8 @@ chiamate: le ritroveremo parlando del seed.
 1. Scrivi `inverti(xs)` che restituisca una nuova lista con gli elementi in ordine inverso.
 2. Scrivi `copia(xs)` che restituisca una copia indipendente (anche delle liste annidate).
 3. Ordina una lista di interi con l'ordinamento per inserzione, modificandola sul posto.
+<!-- nav -->
+
+---
+
+← [Capitolo 9 — Lambda, chiusure e visibilità dei nomi](Libro-09-Chiusure-e-scope) · [Sommario](Home) · [Capitolo 11 — Stringhe, simboli e byte](Libro-11-Stringhe-e-byte) →
